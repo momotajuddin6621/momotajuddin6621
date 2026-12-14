@@ -1,6 +1,5 @@
 ### Hi there 👋, I am Md. Momotaj Uddin Biswas
 #### Soft-Web Developer
-![Soft-Web Developer](https://arturssmirnovs.github.io/github-profile-readme-generator/images/banner.png)
 
 Frontend Developer obsessed with UI/UX, performance, and accessibility. Working with React, TypeScript & Next.js.
 
