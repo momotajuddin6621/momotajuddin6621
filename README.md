@@ -5,7 +5,7 @@ Frontend Developer obsessed with UI/UX, performance, and accessibility. Working 
 
 Skills: J / REACT / JS / HTML / CSS
 
-- 🔭 I’m currently working on this page. 
+- 🔭 I’m currently working on Capstone Project. 
 - 🌱 I’m currently learning Java, C++, React 
 
 
